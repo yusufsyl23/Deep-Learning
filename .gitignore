@@ -1,0 +1,12 @@
+*
+!ANN/
+!ANN/**
+!CNN/
+!CNN/**
+!LSTM/
+!LSTM/**
+!RNN/
+!RNN/**
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+!.gitignore
